@@ -1,0 +1,57 @@
+body {
+    background-color:green;
+    font-family: 'Times New Roman', Times, serif;
+    margin: auto;
+}
+
+.container {
+    background-color: seagreen;
+    padding: var(#555555);
+    margin: auto;
+    max-width: none;
+}
+
+h1 {
+    color: black;
+    text-align: left;
+}
+
+h2 {
+    color: aliceblue;
+    border-bottom: darkturquoise;
+    padding-bottom: 0%;
+}
+
+p {
+    font-size: medium;
+    line-height: normal;
+}
+
+.image-box {
+    text-align: left;
+    margin: auto;
+}
+
+img {
+    width: 3in;
+    border-radius: 150px;
+    border: 50%;
+}
+
+ul {
+    list-style-type: circle;
+    padding-left: 0%;
+}
+
+li {
+    margin-bottom: auto;
+}
+
+a {
+    color: blue;
+    text-decoration: solid;
+}
+
+a:hover {
+    text-decoration: underline;
+}
